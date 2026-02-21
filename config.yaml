@@ -1,0 +1,13 @@
+symbols:
+  - XAUUSD
+  - EURUSD
+  - BTCUSD
+
+base_lot: 0.01
+
+take_profit_usd: 3
+stop_loss_usd: -4
+
+population_size: 6
+mutation_rate: 0.2
+retirement_threshold: -5
